@@ -1,1 +1,3 @@
-Welcome to XRO wiki.
+Welcome to the XRO wiki.
+
+[[Difference between XRO and LIM]]
